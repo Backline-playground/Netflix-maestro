@@ -28,6 +28,7 @@ dependencies {
     implementation jakartaValidationDep
     implementation bvalJsrDep
     runtimeOnly testcontainerDep
+    runtimeOnly commonsCompressDep
 
     implementation project(':maestro-engine')
     implementation project(':maestro-common')
